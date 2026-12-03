@@ -105,6 +105,7 @@ export class AuroHeader extends LitElement {
       /**
        * Deprecated: Use a CSS `margin` style on the element instead.
        * Sets how much space `margin` adds, using `none`, `25`, `50`, `100`, `150`, `200`, `300`, `400`, `600`, or `800`. The space does not currently appear, because the header's styles set its margin to `0`.
+       * @type {'none' | '25' | '50' | '100' | '150' | '200' | '300' | '400' | '600' | '800'}
        * @deprecated Use a CSS `margin` style on the element instead.
        */
       size: {
@@ -126,6 +127,7 @@ export class AuroHeader extends LitElement {
        */
       visualLevel: {
         type: Number,
+        attribute: "visuallevel",
         reflect: true,
         converter(value) {
           const num = Number(value);
