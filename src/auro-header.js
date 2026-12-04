@@ -74,6 +74,7 @@ export class AuroHeader extends LitElement {
 
       /**
        * Sets the semantic heading level, from `1` for `<h1>` to `6` for `<h6>`. Use the level that fits the page outline, and use `visualLevel` to change how the header looks.
+       * @type {number | `${number}`}
        * @default 1
        */
       level: {
@@ -124,6 +125,7 @@ export class AuroHeader extends LitElement {
 
       /**
        * Sets the visual style of the header, from `1` (largest) to `6` (smallest), independent of its heading level. Uses the value of `level` when not set, unless the deprecated `display` is set.
+       * @type {number | `${number}`}
        */
       visualLevel: {
         type: Number,
