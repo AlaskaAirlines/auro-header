@@ -21,6 +21,31 @@ describe("auro-header", () => {
     expect(heading.className).to.include("heading-md");
   });
 
+  // Frameworks that set properties (React 19, Vue `.prop`) pass a quoted
+  // value through as a string, bypassing the attribute converter, so both
+  // forms must behave the same when set directly on the property.
+  for (const [level, visualLevel] of [
+    [2, 3],
+    ["2", "3"],
+  ]) {
+    it(`renders the same heading for ${typeof level} level and visualLevel set as properties`, async () => {
+      const el = await fixture(html`
+        <auro-header level="1" visualLevel="1">Hello World!</auro-header>
+      `);
+
+      el.level = level;
+      el.visualLevel = visualLevel;
+      await el.updateComplete;
+
+      expect(el.shadowRoot.querySelector("h1")).to.equal(null);
+
+      const heading = el.shadowRoot.querySelector("h2");
+      expect(heading).to.not.equal(null);
+      expect(heading.className).to.include("heading-md");
+      expect(heading.className).to.not.include("heading-xl");
+    });
+  }
+
   it("doesn't write the fallback visual style back to visualLevel", async () => {
     const el = await fixture(html`<auro-header level="3">Hello World!</auro-header>`);
 
