@@ -33,6 +33,8 @@ Renders a page or content heading with Auro typography, so you set the heading l
 | -------- | ------------------------------------------------------------- | ------ | -------------------------------------------------------- |
 | register | `name` (string) - The tag name to register the element under. |        | Registers the element with the browser under a tag name. |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -46,7 +48,6 @@ Renders a page or content heading with Auro typography, so you set the heading l
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-header&gt;Hello World!&lt;/auro-header&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -73,7 +74,6 @@ When you don't set `visualLevel`, it uses the value of `level`, including after 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/level.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/level.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-header level="3"&gt;Hello World!&lt;/auro-header&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -165,7 +165,6 @@ Use the `visualLevel` attribute to control the visual style of the header.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/visual-level.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/visual-level.html -->
-
 <pre class="language-html"><code class="language-html">&lt;table&gt;
   &lt;thead&gt;
     &lt;tr&gt;
@@ -280,7 +279,6 @@ See more examples that combine `level` and `visualLevel`.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/additional-examples.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/additional-examples.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-header level="2" visualLevel="1"&gt;Hello World!&lt;/auro-header&gt;
 &lt;auro-header level="2" visualLevel="2"&gt;Hello World!&lt;/auro-header&gt;
 &lt;auro-header level="3" visualLevel="3"&gt;Hello World!&lt;/auro-header&gt;
@@ -306,7 +304,6 @@ The header has no margin of its own. To change the space around it, add a `margi
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/margins.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/margins.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-header level="2" visualLevel="4" style="margin-bottom: var(--ds-size-400)"&gt;Hello World!&lt;/auro-header&gt;
 &lt;ol&gt;
   &lt;li&gt;... thing&lt;/li&gt;
@@ -331,9 +328,9 @@ To use a color from your page styles, wrap the header in a `div` or `span` that 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/color-inheritance.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/color-inheritance.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="color: var(--ds-basic-color-status-error)"&gt;
   &lt;auro-header level="3" visualLevel="2"&gt;There has been an error&lt;/auro-header&gt;
 &lt;/div&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
+<!-- AURO-GENERATED-CONTENT:END -->
