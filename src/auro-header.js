@@ -30,6 +30,8 @@ const MAX_LEVEL = 6;
  * ```
  * @summary An accessible heading with a separate semantic level and visual style, using Auro typography.
  * @customElement auro-header
+ *
+ * @slot - The heading text. {@category ui}
  */
 export class AuroHeader extends LitElement {
   constructor() {
