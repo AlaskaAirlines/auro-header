@@ -32,6 +32,12 @@ Renders a page or content heading with Auro typography, so you set the heading l
 | Name     | Parameters                                                    | Return | Description                                              |
 | -------- | ------------------------------------------------------------- | ------ | -------------------------------------------------------- |
 | register | `name` (string) - The tag name to register the element under. |        | Registers the element with the browser under a tag name. |
+
+### Slots
+
+| Name      | Category | Description       |
+| --------- | -------- | ----------------- |
+| (default) | ui       | The heading text. |
 <!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
 <!-- The below content is automatically added from ./../docs/pages/examples.md -->
