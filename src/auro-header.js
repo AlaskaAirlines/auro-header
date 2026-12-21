@@ -30,6 +30,8 @@ const MAX_LEVEL = 6;
  * ```
  * @summary An accessible heading with a separate semantic level and visual style, using Auro typography.
  * @customElement auro-header
+ *
+ * @slot - The heading text. {@category ui}
  */
 export class AuroHeader extends LitElement {
   constructor() {
@@ -56,6 +58,7 @@ export class AuroHeader extends LitElement {
        * Deprecated: Use a parent element's CSS `color` instead; the header inherits it.
        * Sets the color of the header text with any CSS color value, such as a hex value or a custom property.
        * @deprecated Use a parent element's CSS `color` instead; the header inherits it.
+       * @category ui
        */
       color: {
         type: String,
@@ -66,6 +69,7 @@ export class AuroHeader extends LitElement {
        * Deprecated: Use `visualLevel` and `typography` instead.
        * Sets the visual style when `visualLevel` isn't set, using `800`, `700`, `600`, `500`, `400`, or `300`. The value `display` does not currently work.
        * @deprecated Use `visualLevel` and `typography` instead.
+       * @category ui
        */
       display: {
         type: String,
@@ -76,6 +80,7 @@ export class AuroHeader extends LitElement {
        * Sets the semantic heading level, from `1` for `<h1>` to `6` for `<h6>`. Use the level that fits the page outline, and use `visualLevel` to change how the header looks.
        * @type {number | `${number}`}
        * @default 1
+       * @category a11y
        */
       level: {
         type: Number,
@@ -97,6 +102,7 @@ export class AuroHeader extends LitElement {
        * Deprecated: Use a CSS `margin` style on the element instead.
        * Sets which side `size` adds space to: `top`, `bottom`, or `both`. The space does not currently appear, because the header's styles set its margin to `0`.
        * @deprecated Use a CSS `margin` style on the element instead.
+       * @category ui
        */
       margin: {
         type: String,
@@ -108,6 +114,7 @@ export class AuroHeader extends LitElement {
        * Sets how much space `margin` adds, using `none`, `25`, `50`, `100`, `150`, `200`, `300`, `400`, `600`, or `800`. The space does not currently appear, because the header's styles set its margin to `0`.
        * @type {'none' | '25' | '50' | '100' | '150' | '200' | '300' | '400' | '600' | '800'}
        * @deprecated Use a CSS `margin` style on the element instead.
+       * @category ui
        */
       size: {
         type: String,
@@ -117,6 +124,7 @@ export class AuroHeader extends LitElement {
       /**
        * Sets the typography family of the header: `heading` for heading styles or `display` for display styles. The `visualLevel` picks the size within that family.
        * @default heading
+       * @category ui
        */
       typography: {
         type: String,
@@ -126,6 +134,7 @@ export class AuroHeader extends LitElement {
       /**
        * Sets the visual style of the header, from `1` (largest) to `6` (smallest), independent of its heading level. Uses the value of `level` when not set, unless the deprecated `display` is set.
        * @type {number | `${number}`}
+       * @category ui
        */
       visualLevel: {
         type: Number,
